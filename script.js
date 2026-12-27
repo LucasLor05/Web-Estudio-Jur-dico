@@ -1,4 +1,3 @@
-// Menú hamburguesa
 const menuToggle = document.querySelector('.menu-toggle');
 const nav = document.getElementById('main-nav');
 
@@ -14,7 +13,6 @@ if (menuToggle && nav) {
   });
 }
 
-// Reemplazá cada TOKEN_* por el hash de FormSubmit cuando tengan los datos definitivos
 const ENDPOINTS = {
   abogado1: 'https://formsubmit.co/ajax/5342974cc227ff5c41105b1a2da11327',
   abogado2: 'https://formsubmit.co/ajax/TOKEN_ABOGADO_2',
