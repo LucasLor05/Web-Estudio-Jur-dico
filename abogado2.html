@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kurt Leguisamon | Estudio San Miguel</title>
+    <link rel="icon" href="img/estudio.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-balance-scale-left logo-icon" aria-hidden="true"></i>
+                <span>Estudio San Miguel</span>
+            </a>
+            <button class="menu-toggle" aria-label="Abrir menú de navegación">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav class="nav" id="main-nav">
+                <ul>
+                    <li><a href="index.html">INICIO</a></li>
+                    <li><a href="index.html#equipo">EQUIPO</a></li>
+                    <li><a href="abogado1.html">Rocio Loredo</a></li>
+                    <li><a href="abogado2.html">Kurt Leguisamon</a></li>
+                    <li><a href="abogado3.html">Gabriel</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="profile-section">
+            <div class="container">
+                <a href="index.html#equipo" class="back-link"><i class="fas fa-arrow-left"></i> Volver al equipo</a>
+
+                <div class="profile-grid">
+                    <div class="profile-image-wrap">
+                        <img src="img/abogado1.jpg" alt="Kurt Leguisamon" class="profile-photo">
+                    </div>
+                    <div class="profile-details">
+                        <h1>Kurt Leguisamon</h1>
+                        <p class="team-role">Derecho Integral</p>
+                        <p>Egresado de la Universidad Nacional de José C. Paz. Atención general y seguimiento de causas.</p>
+
+                        <ul class="profile-contact-list">
+                            <li><i class="fas fa-envelope"></i> Email: <strong>A confirmar</strong></li>
+                            <li><i class="fas fa-phone-alt"></i> Celular: <strong>A confirmar</strong></li>
+                            <li><i class="fas fa-map-marker-alt"></i> Ubicación: San Miguel, Buenos Aires</li>
+                        </ul>
+
+                        <a href="index.html#contacto" class="btn-primary">
+                            <i class="fas fa-comments"></i> Consultar por el estudio
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Consulta directa con Kurt Leguisamon</h2>
+                <form id="contact-form" class="contact-form" data-endpoint="abogado2">
+                    <input type="hidden" name="_subject" value="Consulta directa para Kurt Leguisamon - Estudio San Miguel">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                    <div class="form-grid">
+                        <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+                        <input type="text" id="apellido" name="apellido" placeholder="Apellido" required>
+                        <input type="tel" id="whatsapp" name="whatsapp" placeholder="Celular / WhatsApp" required>
+                        <input type="email" id="email" name="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="mensaje" name="mensaje" placeholder="Describí brevemente tu consulta..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Enviar Consulta</button>
+                    <p id="form-message" class="hidden" role="alert" aria-live="assertive"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-bottom">
+            <p>© 2026 Estudio San Miguel · San Miguel, Buenos Aires.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
