@@ -32,7 +32,6 @@ body {
   margin: 0 auto;
 }
 
-/* Header y navegación */
 .header {
   background-color: var(--negro-principal);
   color: var(--dorado);
@@ -86,7 +85,6 @@ body {
   color: var(--dorado-claro);
 }
 
-/* Menú desplegable SERVICIOS */
 .dropdown {
   position: relative;
 }
@@ -133,7 +131,6 @@ body {
   cursor: pointer;
 }
 
-/* Banner */
 .slider-container {
   position: relative;
   display: block;
@@ -183,7 +180,6 @@ body {
   max-width: 700px;
 }
 
-/* Secciones principales */
 section {
   padding: 60px 0;
   background-color: var(--gris-fondo);
@@ -223,7 +219,6 @@ h3 {
   border: 1px solid rgba(200, 162, 55, 0.45);
 }
 
-/* Tarjetas de servicios */
 .service-card,
 .contact-form {
   background-color: var(--gris-superficie);
@@ -269,7 +264,6 @@ h3 {
   color: var(--negro-principal);
 }
 
-/* Mapa y formulario */
 .map-container {
   margin: 20px 0;
   border-radius: 6px;
@@ -316,7 +310,6 @@ h3 {
   display: none;
 }
 
-/* Footer y botón flotante */
 .footer {
   background-color: var(--negro-principal);
   color: var(--dorado);
@@ -370,7 +363,6 @@ h3 {
   color: var(--negro-principal);
 }
 
-/* Pantallas medianas y celulares */
 @media (max-width: 900px) {
   .values-grid,
   .footer-content {
@@ -445,7 +437,6 @@ h3 {
   pointer-events: none;
 }
 
-/* Sección Equipo en index.html */
 .team-section {
   padding: 60px 0;
   background-color: #f8f8f8;
@@ -488,7 +479,6 @@ h3 {
   flex: 1;
 }
 
-/* Páginas individuales (abogado1/2/3.html) */
 .profile-section {
   padding: 50px 0 30px;
 }
@@ -540,7 +530,6 @@ h3 {
   text-decoration: underline;
 }
 
-/* Campos del formulario */
 .contact-form select {
   width: 100%;
   padding: 12px;
