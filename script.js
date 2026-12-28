@@ -52,12 +52,12 @@ if (contactForm && formMessage) {
 
     if (!urlDestino || urlDestino.includes('TOKEN_')) {
       formMessage.textContent = 'Consulta en modo demo para este profesional: configurá su token de FormSubmit para envío real.';
-      formMessage.style.color = '#8c6a10';
+      formMessage.style.color = '#183630';
       return;
     }
 
     formMessage.textContent = 'Enviando consulta...';
-    formMessage.style.color = '#8c6a10';
+    formMessage.style.color = '#183630';
 
     try {
       const formData = new FormData(contactForm);
